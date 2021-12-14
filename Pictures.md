@@ -1,7 +1,3 @@
-## ideation
-
-![initial idea](./images/initial_idea.jpg)
-
 ## electronics
 
 ![diagram](./images/diagram.jpg)
